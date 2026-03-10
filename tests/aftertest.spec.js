@@ -2,7 +2,7 @@ import { test, expect } from "@playwright/test";
 
 test("aftertest", async ({ browser }) => {
 
-const context = await browser.newContext(); na tha inga king
+const context = await browser.newContext(); 
 const page = await context.newPage();
 
 await page.goto("https://www.amazon.in/");
