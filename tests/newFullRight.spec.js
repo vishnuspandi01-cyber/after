@@ -1,5 +1,3 @@
- import{test} from "@playwright/test"
-import { log } from "node:console";
 
  test("newFullRight",async({page})=>{
     await page.goto("https://adactinhotelapp.com/index.php");

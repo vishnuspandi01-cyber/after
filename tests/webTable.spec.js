@@ -10,4 +10,4 @@ test('webTable',async({page})=>{
     expect(rowtable).toEqual('Accountant');
 
 })
- //page.click('//h2[text()="Results"]//ancestor::div[@data-cel-widget="search_result_1"]//following-sibling::div[@role="listitem"]//descendant::h2[contains(@aria-label,"Sponsored Ad - iPhone 17 Pro")]'),
+ 

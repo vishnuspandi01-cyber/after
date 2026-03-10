@@ -16,7 +16,7 @@ test("newDymaic",async({browser})=>{
     const[newpage] = await Promise.all([
              context.waitForEvent("page"),
              page.click("//h2[contains(text(),'Results')]  //ancestor::div[@data-cel-widget='search_result_1']  //following-sibling::div[@role='listitem']  //descendant::h2[contains(@aria-label,'Sponsored Ad - iPhone 17 Pro')   and contains(@aria-label,'Cosmic Orange')]")
-    ])
+    ])//h2[text()='Results']//ancestor::div[@data-cel-widget="search_result_1"]//following-sibling::div[@role="listitem"]//descendant::div[contains(@aria-label="Sponsored Ad - iPhone 16e 128 GB")]
                  await newpage.waitForLoadState();
   
 
